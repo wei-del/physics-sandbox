@@ -1,8 +1,8 @@
 # Tumbleworks — a physics sandbox
 
-[![make.fun competition](https://make.fun/badge/competition/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
-[![make.fun rank](https://make.fun/badge/rank/wei-del/physics-sandbox.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
-[![make.fun reward](https://make.fun/badge/reward/wei-del/physics-sandbox.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![make.fun competition](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![make.fun rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/wei-del/physics-sandbox/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![make.fun reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/wei-del/physics-sandbox/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
 
 Build it. Break it. Collect all three stars.
 
